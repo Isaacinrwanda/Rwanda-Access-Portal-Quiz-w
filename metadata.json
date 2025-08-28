@@ -1,0 +1,5 @@
+{
+  "name": "Rwanda Access Portal Quiz",
+  "description": "A multi-lingual quiz application to test knowledge about Rwanda, with progress saving and certificate generation.",
+  "requestFramePermissions": []
+}
